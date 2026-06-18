@@ -26,9 +26,9 @@ It supports:
 
 ---
 
-## 🧠 ALU Architecture
+## 🧠 RTL Architecture (IEEE Style)
 
-![ALU Architecture](images/alu_architecture.png)
+![Low Power ALU RTL](images/rtl_screenshot.png)
 
 ---
 
